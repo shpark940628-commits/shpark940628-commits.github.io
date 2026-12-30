@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>박성현 | 바이브 코딩 포트폴리오</title>
+<meta property="og:title" content="박성현 | 바이브 코딩 포트폴리오">
+<meta property="og:description" content="국립창원대학교 기계공학과 박성현의 웹 프로젝트와 실습 기록입니다.">
+<style>
+/* 흰색 바탕과 검정색 포인트 */
+*{box-sizing:border-box}
+body{max-width:1240px;margin:auto;padding:0 6%;font:16px/1.7 Arial,"맑은 고딕",sans-serif;color:#111;background:white;word-break:keep-all;letter-spacing:-.04em}
+header,nav,footer,.hero{display:flex;align-items:center;justify-content:space-between}
+header{height:76px;border-bottom:1px solid #ddd}
+nav{gap:24px;font-size:15px}
+a{color:inherit;text-decoration:none}
+nav a:hover,footer a:hover{text-decoration:underline}
+.logo{font:bold 24px Arial;letter-spacing:-1px}
+section,footer{padding:36px 0;border-top:1px solid #ddd}
+.hero{border:0;padding:46px 0}
+h1{font-size:clamp(70px,8vw,110px);letter-spacing:-.09em;line-height:1.2;margin:10px 0 14px -5px}
+h2{font-size:28px;margin:0 0 22px}
+h3{font-size:21px;margin:4px 0}
+p{margin:0;color:#555}
+.intro{font-size:21px}
+.cta{display:inline-block;margin-top:24px;background:#111;color:white;padding:12px 22px;border-radius:8px}
+.cta:hover{background:#444}
+svg{width:52%}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+small{font:bold 13px monospace;letter-spacing:.06em;color:#606060}
+.card{border:1px solid #ddd;padding:18px;border-radius:16px}
+.card:hover{border-color:#111}
+.card h3{margin-top:14px}
+.art{height:160px;display:grid;place-items:center;background:#151515;color:white;border-radius:9px;font:bold 54px Arial}
+.art em{font:20px Arial;color:#ccc}
+.schedule{background:#f1f1f1}
+.calendar{display:grid;width:170px;grid-template-columns:repeat(5,1fr);gap:4px;transform:rotate(-6deg)}
+i{height:19px;background:#ccc;border-radius:3px}
+i:nth-child(3n){background:#888}
+i:nth-child(n+11):nth-child(-n+15){background:#111}
+footer{gap:14px;flex-wrap:wrap;font-size:15px}
+:focus-visible{outline:3px solid #777;outline-offset:4px}
+/* 휴대폰에서는 내용을 한 열로 배치합니다. */
+@media(max-width:760px){
+ .hero{flex-direction:column;align-items:start;gap:20px;padding:34px 0}
+ svg{width:min(100%,440px);margin:auto}
+ .grid{grid-template-columns:1fr;gap:22px}
+ nav{gap:14px;font-size:14px}
+ .intro{font-size:18px}
+ section,footer{padding:26px 0}
+}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+</head>
+<body id="top">
+<header>
+<a class="logo" href="#top">PSH.</a>
+<nav><a href="#work">경험</a><a href="#projects">프로젝트</a><a href="#contact">연락처</a></nav>
+</header>
+<main>
+<!-- 기획 메모에 작성한 자기소개 -->
+<section class="hero">
+<div>
+<strong>국립창원대학교 · 기계공학과</strong>
+<h1>박성현.</h1>
+<p class="intro">기계공학부 바이브 코딩 학생</p>
+<a class="cta" href="#projects">프로젝트 보기</a>
+</div>
+<svg viewBox="0 0 580 395" aria-hidden="true">
+<defs><pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#ddd"/></pattern></defs>
+<rect width="580" height="395" fill="url(#dots)"/>
+<g id="surface" stroke="#111" fill="white" stroke-linejoin="round"></g>
+</svg>
+</section>
+<section id="work">
+<h2>경험과 활동</h2>
+<div class="grid">
+<article><small>실습 1</small><h3>학점 계산기 제작</h3><p>과목을 추가하거나 삭제하면 평점과 이수 학점이 바로 바뀌는 계산기를 만들었습니다.</p></article>
+<article><small>실습 2 · 진행 중</small><h3>포트폴리오 실습</h3><p>직접 만든 웹 도구를 한곳에 모으고, 휴대폰에서도 편하게 볼 수 있도록 화면을 구성하고 있습니다.</p></article>
+</div>
+</section>
+<section id="projects">
+<h2>프로젝트</h2>
+<div class="grid">
+<!-- 계산기 파일은 index.html과 같은 폴더에 둡니다. -->
+<a class="card" href="vibe-coding2.html">
+<div class="art" aria-hidden="true"><div>4.10 <em>/ 4.5</em></div></div>
+<h3>학점 계산기</h3><p>과목별 학점과 성적을 입력해 이번 학기 평점을 확인하세요.</p>
+</a>
+<!-- 실습 3이 끝나면 아래 #을 웹앱 주소로 바꿉니다. -->
+<a class="card" id="team" href="#" target="_blank" rel="noopener">
+<div class="art schedule" aria-hidden="true"><div class="calendar"></div></div>
+<h3>팀플 공강 찾기 <small id="status"></small></h3>
+<p>팀원들의 시간표를 비교해 모두가 만날 수 있는 시간을 찾는 도구입니다.</p>
+</a>
+</div>
+</section>
+</main>
+<footer id="contact">
+<strong>연락처</strong>
+<a href="https://github.com/shpark940628-commits" target="_blank" rel="noopener">GitHub @shpark940628-commits</a>
+<a href="#top">맨 위로</a>
+</footer>
+<script>
+// 시간표 모양을 만들고 실제 주소가 생길 때까지 준비 상태를 표시합니다.
+document.querySelector('.calendar').innerHTML='<i></i>'.repeat(20);
+const team=document.getElementById('team');
+if(team.getAttribute('href')==='#'){
+  const label=document.getElementById('status');
+  label.textContent='준비 중';
+  team.onclick=event=>{
+    event.preventDefault();
+    label.textContent='실습 3에서 공개 예정';
+  };
+}
+// 수학 함수의 곡면을 흑백 격자로 그립니다.
+const n=44;
+function point(i,j){
+  const x=2*i/n-1, y=2*j/n-1, t=12*(x*x+y*y);
+  const z=t ? Math.sin(t)/t : 1;
+  return (290+138*(x-y))+','+(240+65*(x+y)-z*190);
+}
+let paths='';
+for(let j=0;j<n;j++){
+  let d='M'+point(0,j);
+  for(let i=1;i<=n;i++) d+='L'+point(i,j);
+  for(let i=n;i>=0;i--) d+='L'+point(i,j+1);
+  paths+='<path d="'+d+'Z"/>';
+  let mesh='';
+  for(let i=0;i<=n;i++) mesh+='M'+point(i,j)+'L'+point(i,j+1);
+  paths+='<path d="'+mesh+'" fill="none"/>';
+}
+document.getElementById('surface').innerHTML=paths;
+</script>
+</body>
+</html>
+
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>학점 계산기</title>
+<style>
+/* 화면 크기에 맞춰 표와 입력칸의 너비를 조절합니다. */
+*{box-sizing:border-box}
+body{margin:0;background:#eff3fc;color:#182647;font:16px/1.5 Arial,"맑은 고딕",sans-serif}
+main{max-width:740px;margin:6vh auto;padding:0 16px}
+h1{font-size:32px;letter-spacing:-2px;margin:0}
+h1:before{content:"Σ";display:inline-block;text-align:center;background:#304ee6;color:white;width:44px;border-radius:13px;margin-right:12px;font-size:29px}
+p{color:#53627e;margin:12px 0 24px;word-break:keep-all}
+section{background:white;border-radius:22px;padding:24px;box-shadow:0 10px 35px #2139850d}
+table{width:100%;table-layout:fixed;border-spacing:4px 10px}
+th{color:#52617b;font-size:14px}
+th:first-child{width:44%;text-align:left;padding-left:8px}
+th:last-child{width:50px}
+input,select,button{font:inherit;width:100%;height:44px;border:1px solid #d6def0;border-radius:10px;background:white;color:inherit;padding:0 10px}
+button{cursor:pointer;color:#304ee6;font-weight:bold;background:#f1f4ff}
+button:hover{background:#dce4ff}
+td button{color:#a53049;background:white;border:0;font-size:23px;padding:0}
+td button:hover{background:#fff0f1}
+:focus-visible{outline:3px solid #849aff}
+#add{margin:6px 0 22px;border:1px dashed #acbbef}
+.result{display:flex;justify-content:space-between;align-items:center;background:#243fc9;color:white;border-radius:16px;padding:20px 26px}
+.result div:last-child{text-align:right}
+strong{font-size:46px;letter-spacing:-2px}
+b{font-size:29px}
+small{display:block;margin-top:16px;font-size:14px;color:#52617b;word-break:keep-all}
+@media(max-width:540px){
+ main{margin:26px auto;padding:0 10px}
+ section{padding:12px}
+ th:first-child{width:38%}
+ th:last-child{width:34px}
+ input,select{padding:0 3px}
+ .result{padding:16px;font-size:14px}
+ strong{font-size:36px}
+}
+</style>
+</head>
+<body>
+<main>
+<h1>학점 계산기</h1>
+<p>과목별 학점과 성적을 입력하면 이번 학기 평점이 바로 계산돼요.</p>
+<section>
+<table aria-label="이번 학기 과목">
+<thead><tr><th>과목명</th><th>학점</th><th>성적</th><th>삭제</th></tr></thead>
+<tbody id="rows"></tbody>
+</table>
+<button id="add">＋ 과목 추가</button>
+<div class="result" aria-live="polite">
+<div>이번 학기 평점<br><strong id="gpa">—</strong> / 4.5</div>
+<div>총 이수 학점<br><b id="total">0</b> 학점</div>
+</div>
+<small>P는 이수 학점에만, F는 평점 계산에만 포함돼요.<br>성적을 선택하지 않은 과목은 계산에서 제외돼요.</small>
+</section>
+</main>
+<script>
+// 성적별 평점과 표를 준비합니다.
+const points = {'A+':4.5,A0:4,'B+':3.5,B0:3,'C+':2.5,C0:2,'D+':1.5,D0:1,F:0,P:null};
+const rows = document.querySelector('#rows');
+
+// 과목 한 줄을 만들고 삭제 버튼을 연결합니다.
+function addRow(){
+  const row = rows.insertRow();
+  row.innerHTML = `
+    <td><input aria-label="과목명" placeholder="과목명 입력"></td>
+    <td><select aria-label="학점"></select></td>
+    <td><select aria-label="성적"><option value="">선택</option></select></td>
+    <td><button aria-label="과목 삭제">×</button></td>`;
+  const [credit, grade] = row.querySelectorAll('select');
+  for(let i=0.5; i<=6; i+=0.5) credit.add(new Option(i,i));
+  credit.value = '3';
+  for(const key of Object.keys(points)) grade.add(new Option(key,key));
+  row.querySelector('button').onclick = () => {
+    row.remove();
+    calculate();
+  };
+}
+
+// 이수 학점과 평점 계산에 쓰이는 학점을 따로 합산합니다.
+function calculate(){
+  let earned=0, credits=0, sum=0;
+  for(const row of rows.rows){
+    const [credit, grade] = row.querySelectorAll('select');
+    const c = Number(credit.value);
+    const g = grade.value;
+    if(!g) continue;
+    if(g !== 'F') earned += c;
+    if(g !== 'P'){
+      credits += c;
+      sum += c * points[g];
+    }
+  }
+  // 소수 셋째 자리에서 반올림하고 두 자리까지 표시합니다.
+  document.querySelector('#gpa').textContent = credits
+    ? (Math.round(sum*100/credits)/100).toFixed(2) : '—';
+  document.querySelector('#total').textContent = earned;
+}
+
+// 처음에는 세 줄을 보여 주고, 선택이 바뀌면 다시 계산합니다.
+rows.onchange = calculate;
+document.querySelector('#add').onclick = addRow;
+for(let i=0; i<3; i++) addRow();
+</script>
+</body>
+</html>
