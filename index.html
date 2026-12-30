@@ -28,11 +28,12 @@ p{margin:0;color:#555}
 svg{width:52%}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
 small{font:bold 13px monospace;letter-spacing:.06em;color:#606060}
+.open{display:inline-block;margin:16px 0 2px;border-bottom:1px solid;font-weight:bold;font-size:15px}
 .card{border:1px solid #ddd;padding:18px;border-radius:16px}
 .card:hover{border-color:#111}
 .card h3{margin-top:14px}
 .art{height:160px;display:grid;place-items:center;background:#151515;color:white;border-radius:9px;font:bold 54px Arial}
-.art em{font:20px Arial;color:#ccc}
+.art em{font:17px Arial;color:#ccc}.art em:first-child{display:block;font-size:14px;letter-spacing:0;text-align:center;margin-bottom:6px}.hero>div{flex:1}.intro{font-size:clamp(16px,1.55vw,21px)}
 .schedule{background:#f1f1f1}
 .calendar{display:grid;width:170px;grid-template-columns:repeat(5,1fr);gap:4px;transform:rotate(-6deg)}
 i{height:19px;background:#ccc;border-radius:3px}
@@ -58,12 +59,12 @@ footer{gap:14px;flex-wrap:wrap;font-size:15px}
 <nav><a href="#work">경험</a><a href="#projects">프로젝트</a><a href="#contact">연락처</a></nav>
 </header>
 <main>
-<!-- 기획 메모에 작성한 자기소개 -->
+<!-- 자기소개와 함수 그래프 -->
 <section class="hero">
 <div>
 <strong>국립창원대학교 · 기계공학과</strong>
 <h1>박성현.</h1>
-<p class="intro">기계공학부 바이브 코딩 학생</p>
+<p class="intro">기계공학을 공부하며<br>대학 생활에 쓸 웹 도구를 만듭니다.</p>
 <a class="cta" href="#projects">프로젝트 보기</a>
 </div>
 <svg viewBox="0 0 580 395" aria-hidden="true">
@@ -75,17 +76,17 @@ footer{gap:14px;flex-wrap:wrap;font-size:15px}
 <section id="work">
 <h2>경험과 활동</h2>
 <div class="grid">
-<article><small>실습 1</small><h3>학점 계산기 제작</h3><p>과목을 추가하거나 삭제하면 평점과 이수 학점이 바로 바뀌는 계산기를 만들었습니다.</p></article>
-<article><small>실습 2 · 진행 중</small><h3>포트폴리오 실습</h3><p>직접 만든 웹 도구를 한곳에 모으고, 휴대폰에서도 편하게 볼 수 있도록 화면을 구성하고 있습니다.</p></article>
+<article><small>실습 1</small><h3>학점 계산기 제작</h3><p>P와 F를 다르게 처리하도록 계산식을 나눴습니다. 3학점 A+와 2학점 B+를 입력해 교재 예시의 평점 4.10과 일치하는지 확인했습니다.</p></article>
+<article><small>실습 2</small><h3>GitHub Pages 배포</h3><p>공개한 사이트에서 학점 계산기를 누르면 404 오류가 났습니다. 카드의 링크를 실제 파일명인 gpa.html로 고치고 두 페이지를 분리했습니다.</p></article>
 </div>
 </section>
 <section id="projects">
 <h2>프로젝트</h2>
 <div class="grid">
 <!-- 계산기 파일은 index.html과 같은 폴더에 둡니다. -->
-<a class="card" href="vibe-coding2.html">
-<div class="art" aria-hidden="true"><div>4.10 <em>/ 4.5</em></div></div>
-<h3>학점 계산기</h3><p>과목별 학점과 성적을 입력해 이번 학기 평점을 확인하세요.</p>
+<a class="card" href="gpa.html">
+<div class="art" aria-hidden="true"><div><em>계산 예시</em> 4.10 <em>/ 4.5</em></div></div>
+<h3>학점 계산기</h3><p>과목별 학점과 성적을 입력해 평점과 이수 학점을 확인하세요.</p><span class="open">계산기 열기</span>
 </a>
 <!-- 실습 3이 끝나면 아래 #을 웹앱 주소로 바꿉니다. -->
 <a class="card" id="team" href="#" target="_blank" rel="noopener">
